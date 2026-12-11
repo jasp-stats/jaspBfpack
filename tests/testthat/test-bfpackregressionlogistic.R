@@ -36,7 +36,7 @@ options <-
     standardize = FALSE
   )
 
-debug <- read.csv("https://raw.githubusercontent.com/jasp-stats/jasp-desktop/development/Resources/Data%20Sets/debug.csv")
+debug <- read.csv(system.file("jaspData", "debug.csv", package = "jaspTools", mustWork = TRUE))
 dt <- debug[, c("contNormal", "contcor1", "contBinom")]
 dt$contBinom <- as.factor(dt$contBinom)
 
@@ -106,7 +106,7 @@ options <-
     standardize = FALSE
   )
 
-debug <- read.csv("https://raw.githubusercontent.com/jasp-stats/jasp-desktop/development/Resources/Data%20Sets/debug.csv")
+debug <- read.csv(system.file("jaspData", "debug.csv", package = "jaspTools", mustWork = TRUE))
 dt <- debug[, c("contNormal", "contcor1", "facFive")]
 dt$facFive <- as.ordered(dt$facFive)
 

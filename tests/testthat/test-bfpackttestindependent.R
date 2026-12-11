@@ -33,7 +33,7 @@ options <-
     tablesStandardHypothesesViewBfs = FALSE
   )
 
-debug <- read.csv("https://raw.githubusercontent.com/jasp-stats/jasp-desktop/development/Resources/Data%20Sets/debug.csv")
+debug <- read.csv(system.file("jaspData", "debug.csv", package = "jaspTools", mustWork = TRUE))
 dt <- debug[, c("contNormal", "facExperim")]
 dt$facExperim <- as.factor(dt$facExperim)
 set.seed(1)

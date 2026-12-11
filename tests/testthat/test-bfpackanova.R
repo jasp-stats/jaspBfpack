@@ -37,7 +37,7 @@ options <- list(
   tablesStandardHypothesesViewBfs = FALSE
   )
 
-debug <- read.csv("https://raw.githubusercontent.com/jasp-stats/jasp-desktop/development/Resources/Data%20Sets/debug.csv")
+debug <- read.csv(system.file("jaspData", "debug.csv", package = "jaspTools", mustWork = TRUE))
 dt <- debug[, c("contNormal", "facFive", "facGender")]
 dt$facGender <- as.factor(dt$facGender)
 
