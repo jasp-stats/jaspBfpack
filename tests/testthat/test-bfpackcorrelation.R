@@ -94,11 +94,8 @@ test_that("Estimates Table results match", {
 })
 
 test_that("Manual Hypotheses Legend table results match", {
-  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_legendTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-                                 list("sales_with_adverts=airplay_with_adverts=attract_with_adverts",
-                                      "H1", "sales_with_adverts&gt;airplay_with_adverts&gt;attract_with_adverts",
-                                      "H2", "complement", "H3"))
+  table <- results[["results"]][["bfpackContainer"]][["collection"]][["bfpackContainer_resultsContainer"]][["collection"]][["bfpackContainer_resultsContainer_legendTable"]]
+  jaspTools::expect_snapshot_table(table, "manual-hypotheses-legend")
 })
 
 test_that("Evidence Matrix (log BFs) table results match", {
