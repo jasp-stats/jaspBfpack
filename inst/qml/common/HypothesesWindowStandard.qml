@@ -60,7 +60,7 @@ Group
 
 	property var hypoString: onlyUnequal ? 
 	(multiTest ? 
-			[qsTr("H0: ") + parName + " = test value", qsTr("H±: ") + parName + " ≠ test value"] : 
+			[qsTr("H0: ") + parName + " = " + qsTr("Test value"), qsTr("H±: ") + parName + " \u2260 " + qsTr("Test value")] :
 			// variances test
 			[qsTr("H0: Equal variances"), qsTr("H±: Unequal variances")]) : 
 	specificMu ? 

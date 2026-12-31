@@ -27,6 +27,8 @@
 * Interaction terms in the manual hypotheses legend show `:` instead of `___X___`.
 
 ## Fixed
+- Translate the test-value label in the multivariate standard hypotheses without changing parameter names or mathematical operators.
+
 * The standard Bayes factor table for variances and the multivariate t-test now negates the log Bayes factor for the reverse comparison. Through 0.97.2.5 it showed the reciprocal of the logarithm.
 * The three-hypothesis table now retains log Bayes factors of 1 and explains that 0 marks the best hypothesis.
 * The manual hypotheses table now keeps posterior probabilities between 0 and 1 on the log scale. Through 0.97.2.5 it displayed their logarithms as probabilities.
